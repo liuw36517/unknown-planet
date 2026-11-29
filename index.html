@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#070b1f">
+  <title>UNKNOWN PLANET · 未知星球</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game"></canvas>
+    <div id="hud" class="hidden">
+      <div class="hud-top"><div class="planet-name">UNKNOWN PLANET <span>未知星球</span></div><div class="coords"><span id="coordinates">X 0 · Z 0</span><span id="clock">00:00</span></div></div>
+      <div class="reticle"><i></i><i></i><i></i><i></i></div>
+      <div class="hud-bottom"><div class="meters"><span>生命</span><div class="meter"><b id="health"></b></div><span>能量</span><div class="meter energy"><b id="energy"></b></div></div><div class="mission"><b>探索任务</b><span id="mission-text">调查附近的文明遗迹</span><div class="progress"><b id="progress"></b></div></div></div>
+      <div id="map" class="map hidden"><div class="map-title">区域扫描</div><canvas id="map-canvas" width="140" height="140"></canvas></div>
+      <div id="hint" class="hint hidden"></div>
+      <div id="joystick" class="joystick"><div class="stick"></div></div>
+      <div class="touch-look" id="touch-look"></div>
+      <div class="actions"><button id="jump" aria-label="跳跃">跳跃</button><button id="interact" aria-label="交互">交互</button><button id="map-toggle" aria-label="地图">地图</button><button id="fullscreen" aria-label="全屏">全屏</button></div>
+    </div>
+    <div id="start-screen" class="overlay"><div class="start-card"><div class="eyebrow">探索未知 · 接触文明</div><h1>UNKNOWN<br><em>PLANET</em></h1><p>未知星球 · 外星文明探索计划</p><div class="brief">信号源来自一座失落的城市。穿越遗迹，寻找能源核心，揭开这个星球最后的秘密。</div><button id="start">开始探索</button><small>WASD 移动 · 鼠标观察 · E 交互</small></div></div>
+    <div id="modal" class="overlay hidden"><div class="modal-card"><button id="close-modal" class="close">×</button><div class="eyebrow">文明档案</div><h2 id="modal-title"></h2><p id="modal-text"></p></div></div>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
